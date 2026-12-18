@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOVEFRAME | Photobooth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="header-logo">LOVEFRAME ♡</a>
+        <span class="header-caption">YOUR LITTLE PHOTOBOOTH</span>
+    </header>
+
+    <main class="booth-container">
+        <p class="small-label">MAKE A MEMORY</p>
+        <h1>Strike a pose!</h1>
+        <p class="page-description">
+            Get ready! We'll take four photos for your strip.
+        </p>
+
+        <section class="camera-box">
+            <video id="camera" autoplay playsinline></video>
+            <div id="countdown" class="countdown"></div>
+            <div id="camera-message" class="camera-message">
+                Starting your camera...
+            </div>
+        </section>
+
+        
+<div class="filter-options">
+    <button class="filter-button active" data-filter="original">Original</button>
+    <button class="filter-button" data-filter="ae">AE</button>
+    <button class="filter-button" data-filter="tiara">Tiara</button>
+    <button class="filter-button" data-filter="soft">Soft</button>
+    <button class="filter-button" data-filter="dreamy">Dreamy</button>
+    <button class="filter-button" data-filter="creamy">Creamy</button>
+    <button class="filter-button" data-filter="peachy">Peachy</button>
+    <button class="filter-button" data-filter="rosy">Rosy</button>
+    <button class="filter-button" data-filter="cool">Cool</button>
+    <button class="filter-button" data-filter="film">Film</button>
+    <button class="filter-button" data-filter="faded">Faded</button>
+    <button class="filter-button" data-filter="rosyglow">Rosy Glow</button>
+    <button class="filter-button" data-filter="warm">Warm</button>
+    <button class="filter-button" data-filter="vintage">Vintage</button>
+    <button class="filter-button" data-filter="bw">B&W</button>
+</div>
+
+        </div>
+
+        <div class="capture-section">
+            <p id="photo-progress">PHOTO 1 OF 4</p>
+            <button id="capture-button" class="main-button" disabled>
+                TAKE PHOTO ♡
+            </button>
+            <p class="capture-note">Get ready for your 3-second countdown!</p>
+        </div>
+
+        <div id="photo-thumbnails" class="thumbnail-container"></div>
+
+        <a href="index.html" class="back-link">← Back to welcome page</a>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

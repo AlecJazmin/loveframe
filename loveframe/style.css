@@ -1,0 +1,368 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+    --cream: #fffaf5;
+    --pink: #e9b9c7;
+    --dark-pink: #bd7e92;
+    --text: #604c50;
+    --light-pink: #f9e9ed;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+}
+
+h1, h2, .logo {
+    font-family: 'Playfair Display', serif;
+}
+
+.welcome-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, #f9e9ed, transparent 40%),
+        var(--cream);
+}
+
+.welcome-container {
+    max-width: 650px;
+    text-align: center;
+}
+
+.small-label {
+    color: var(--dark-pink);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.logo {
+    font-size: clamp(48px, 10vw, 86px);
+    letter-spacing: 5px;
+    color: #9f697c;
+}
+
+.welcome-decoration {
+    color: var(--pink);
+    font-size: 35px;
+    margin: 12px 0;
+}
+
+.welcome-container h2 {
+    font-size: 35px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.welcome-description,
+.page-description {
+    color: #907b7e;
+    line-height: 1.8;
+    max-width: 480px;
+    margin: 0 auto 28px;
+    font-size: 14px;
+}
+
+.main-button {
+    display: inline-block;
+    background: var(--dark-pink);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 28px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.main-button:hover {
+    background: #a96b80;
+    transform: translateY(-2px);
+}
+
+.main-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.welcome-footer {
+    margin-top: 30px;
+    color: #ad9298;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* HEADER */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 23px 7%;
+    border-bottom: 1px solid #f0e4e1;
+}
+
+.header-logo {
+    font-family: 'Playfair Display', serif;
+    color: #9f697c;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.header-caption {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #ad9298;
+}
+
+/* BOOTH PAGE */
+
+.booth-container,
+.result-container {
+    width: min(100% - 30px, 650px);
+    margin: 55px auto;
+    text-align: center;
+}
+
+.booth-container h1,
+.result-container h1 {
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.camera-box {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 4 / 3;
+    margin: 25px auto;
+    overflow: hidden;
+    background: #eadde0;
+    border: 8px solid white;
+    box-shadow: 0 5px 25px #a77d7d20;
+}
+
+.camera-box video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scaleX(-1);
+}
+
+.camera-message {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #00000055;
+    color: white;
+    font-size: 14px;
+    padding: 20px;
+}
+
+.countdown {
+    position: absolute;
+    inset: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 100px;
+    font-weight: bold;
+    text-shadow: 0 2px 15px #0008;
+}
+
+.filter-section > p,
+.capture-section > p:first-child {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 25px 0 13px;
+    color: #a77d7d;
+}
+
+.filter-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.filter-button {
+    background: white;
+    border: 1px solid #ead5da;
+    color: var(--text);
+    border-radius: 30px;
+    padding: 9px 16px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.filter-button.active {
+    background: var(--dark-pink);
+    color: white;
+    border-color: var(--dark-pink);
+}
+
+.capture-section {
+    margin-top: 25px;
+}
+
+.capture-note {
+    font-size: 11px;
+    color: #a48c91;
+    margin-top: 12px;
+}
+
+.thumbnail-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.thumbnail-container img {
+    width: 85px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 3px solid white;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.back-link {
+    display: inline-block;
+    color: #a77d7d;
+    font-size: 12px;
+    text-decoration: none;
+    margin: 25px 0;
+}
+
+/* RESULT PAGE */
+
+.result-container {
+    max-width: 600px;
+}
+
+.photo-strip {
+    background: #fff;
+    width: 280px;
+    margin: 35px auto;
+    padding: 18px;
+    box-shadow: 0 5px 25px #a77d7d25;
+}
+
+.strip-heading {
+    text-align: center;
+    padding: 5px 0 16px;
+}
+
+.strip-heading h2 {
+    font-size: 24px;
+    color: #9f697c;
+    letter-spacing: 2px;
+}
+
+.strip-heading p,
+.strip-footer p {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #ad9298;
+    margin-top: 5px;
+}
+
+.result-photos {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.result-photos img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.strip-footer {
+    text-align: center;
+    padding: 17px 0 3px;
+}
+
+.strip-footer span {
+    display: block;
+    color: #bd7e92;
+    margin-top: 8px;
+    font-size: 17px;
+}
+
+.result-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.secondary-button {
+    border: 1px solid #dcb6c1;
+    background: transparent;
+    color: #9f697c;
+    border-radius: 5px;
+    padding: 13px 25px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.secondary-button:hover {
+    background: var(--light-pink);
+}
+
+@media (max-width: 500px) {
+    .site-header {
+        padding: 18px 5%;
+    }
+
+    .header-caption {
+        font-size: 8px;
+    }
+
+    .booth-container,
+    .result-container {
+        margin-top: 35px;
+    }
+
+    .booth-container h1,
+    .result-container h1 {
+        font-size: 34px;
+    }
+
+    .welcome-container h2 {
+        font-size: 28px;
+    }
+}
